@@ -1,7 +1,7 @@
 <header>
 <div class="logo">
     <a href="#"><img src="logo.png" alt="Логотип"></a>
-</div>
+ </div>
     <nav>
     <ul>
     <li><a href="index.php">Главная</a></li>
@@ -9,4 +9,5 @@
     <li><a href="contacts.php">Контакты</a></li>
     </ul>
     </nav>
+
 </header>
