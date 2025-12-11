@@ -1,6 +1,6 @@
 <header>
 <div class="logo">
-    <a href="#"><img src="logo.png" alt="Логотип"></a>
+    <a> href="#"><img src="logo.png" alt="Логотип"></a>
  </div>
     <nav>
     <ul>
@@ -11,3 +11,4 @@
     </nav>
 
 </header>
+
